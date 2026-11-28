@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixel Art</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="datos.js" defer></script>
+  <script src="ra2.js" defer></script>
+  <script src="ra4.js" defer></script>
+  <script src="ra6.js" defer></script>
+  <script src="ra5.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <h1 id="titulo">Sin título</h1>
+    <p id="info" class="info"></p>
+
+    <div class="zona">
+      <section class="panel">
+        <form id="ajustes" novalidate>
+          <h2>Nuevo lienzo</h2>
+
+          <div class="campo">
+            <label for="nombre">Nombre del dibujo</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="off">
+            <span class="error" id="error-nombre"></span>
+          </div>
+
+          <div class="campo">
+            <label for="tamano">Tamaño <small>(de 4 a 24)</small></label>
+            <input id="tamano" name="tamano" type="text" inputmode="numeric" autocomplete="off">
+            <span class="error" id="error-tamano"></span>
+          </div>
+
+
+          <button type="submit">Crear lienzo</button>
+        </form>
+
+        <h2>Paleta</h2>
+        <div id="paleta" class="paleta"></div>
+      </section>
+
+      <div id="lienzo" class="lienzo"></div>
+    </div>
+  </main>
+</body>
+</html>
