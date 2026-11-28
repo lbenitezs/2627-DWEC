@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cafetería</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="datos.js" defer></script>
+  <script src="ra2.js" defer></script>
+  <script src="ra4.js" defer></script>
+  <script src="ra6.js" defer></script>
+  <script src="ra5.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="barra">
+    <h1 id="titulo">Cafetería</h1>
+    <p id="info" class="info"></p>
+  </header>
+
+  <main class="tienda">
+    <section class="carta">
+      <h2>Carta</h2>
+      <div id="catalogo" class="catalogo"></div>
+    </section>
+
+    <aside class="pedido">
+      <h2>Tu pedido</h2>
+      <ul id="lineas" class="lineas"></ul>
+      <p id="promo" class="promo" hidden></p>
+
+      <form id="confirmacion" novalidate>
+        <h3>Confirmar pedido</h3>
+
+        <div class="campo">
+          <label for="cliente">Nombre del cliente</label>
+          <input id="cliente" name="cliente" type="text" autocomplete="off">
+          <span class="error" id="error-cliente"></span>
+        </div>
+
+        <div class="campo">
+          <label for="mesa">Mesa <small>(de 1 a 20)</small></label>
+          <input id="mesa" name="mesa" type="text" inputmode="numeric" autocomplete="off">
+          <span class="error" id="error-mesa"></span>
+        </div>
+
+        <div class="campo">
+          <label for="propina">Propina <small>(opcional, de 0 a 30 %)</small></label>
+          <input id="propina" name="propina" type="text" inputmode="numeric" autocomplete="off">
+          <span class="error" id="error-propina"></span>
+        </div>
+
+        <button type="submit">Confirmar pedido</button>
+      </form>
+
+      <h2 class="titulo-historial">Pedidos confirmados</h2>
+      <ul id="pedidos" class="pedidos"></ul>
+    </aside>
+  </main>
+</body>
+</html>
