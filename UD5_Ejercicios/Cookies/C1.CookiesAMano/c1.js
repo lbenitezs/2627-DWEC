@@ -19,6 +19,9 @@ function leerCookie(nombre){
 }
 
 function borrarCookie(nombre){
+    //let fecha=new Date();
+    //fecha.setTime(fecha.getTime() - (7*24*60*60*1000)); //Restar 7 días
+    //document.cookie =nombre+ '= ;expires='+fecha.toUTCString+'';path/';
 
      document.cookie =nombre+ '= ;expires=Thu, 01 Jan 1970 00:00:00 GMT;path/';
 
