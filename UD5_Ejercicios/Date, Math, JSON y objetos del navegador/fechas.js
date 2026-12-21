@@ -1,4 +1,4 @@
-// Sesión 30 · F1–F7 — SOLUCIÓN (para el profesorado)
+// Sesión 30 · F1–F7 — SOLUCIÓN
 
 // F1
 function saludoSegunHora(fecha) {
